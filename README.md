@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/harbor">
+    <img src="https://astrona.io/courses/harbor/banner.svg" alt="Harbor: course domains on Astrona" width="100%">
+  </a>
+</p>
+
 # ATP020 — Harbor
 
 An Astrona **training path**: a course track that groups training series
