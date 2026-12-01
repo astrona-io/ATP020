@@ -13,7 +13,7 @@ metadata:
     the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -53,7 +53,7 @@ spec:
       title: "Architecture, Installation & Harbor CLI Basics"
       description: "Harbor's components and OCI artifacts, installing Harbor with Helm and TLS (and the Docker Compose installers), and the harbor command-line tool with credentials and contexts."
       weight: 10
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS100
           repository: "https://github.com/astrona-io/ATS100"
@@ -64,7 +64,7 @@ spec:
       title: "Project Management, RBAC & Multi-Tenancy"
       description: "Public and private projects, member roles, storage quotas, tag retention and immutability, and OIDC and LDAP identity with group-based access."
       weight: 20
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS101
           repository: "https://github.com/astrona-io/ATS101"
@@ -75,7 +75,7 @@ spec:
       title: "Content Trust, Vulnerability Scanning & SBOMs"
       description: "Scanning with Trivy, SBOM generation, Cosign signatures and signature enforcement, CVE allowlists, and preventing vulnerable images from being pulled."
       weight: 25
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS102
           repository: "https://github.com/astrona-io/ATS102"
@@ -86,7 +86,7 @@ spec:
       title: "Replication, P2P Preheating & Remote Registries"
       description: "Push and pull replication, registry endpoints, proxy cache projects, and P2P preheating with Dragonfly."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS103
           repository: "https://github.com/astrona-io/ATS103"
@@ -97,7 +97,7 @@ spec:
       title: "Harbor CLI Automation, REST API & Webhooks"
       description: "Automating Harbor with the harbor CLI and the REST API v2.0, robot accounts, and webhook notifications for CI/CD pipelines."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS104
           repository: "https://github.com/astrona-io/ATS104"
@@ -108,7 +108,7 @@ spec:
       title: "Enterprise Operations, High Availability & Helm"
       description: "High availability with harbor-helm, external PostgreSQL, Redis and S3-compatible storage, backup, upgrades and database migration."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS105
           repository: "https://github.com/astrona-io/ATS105"
